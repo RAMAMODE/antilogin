@@ -1,0 +1,26 @@
+{
+  "name": "secure-gate",
+  "version": "2.0.0",
+  "description": "Web login + MongoDB, akun dikelola lewat bot Telegram (webhook), siap deploy ke Vercel",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "dev:bot": "node scripts/dev-bot-polling.js",
+    "init-db": "node scripts/init-db.js",
+    "set-webhook": "node scripts/set-webhook.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "connect-mongo": "^5.1.0",
+    "dotenv": "^16.4.5",
+    "ejs": "^3.1.10",
+    "express": "^4.21.1",
+    "express-session": "^1.18.1",
+    "helmet": "^8.0.0",
+    "mongodb": "^6.10.0",
+    "telegraf": "^4.16.3"
+  }
+}
